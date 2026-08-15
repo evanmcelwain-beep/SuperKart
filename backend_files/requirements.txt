@@ -1,3 +1,6 @@
-streamlit
-requests
+flask
 pandas
+numpy
+scikit-learn
+xgboost
+joblib
